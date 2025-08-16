@@ -1,0 +1,47 @@
+Hello there! My name is Poojan.
+I'm a Software Engineer with experience building scalable web apps, optimizing high‑performance databases, and integrating AI/LLM‑powered solutions for real‑world business problems.
+
+🔹 Skilled in Java, Python, C++, and SQL, I specialize in building backend systems, APIs, and cloud‑native applications using React.js, Node.js, Flask, and Spring Boot.
+🔹 Experienced with AWS, GCP, Docker, Kubernetes, Kafka, and CI/CD pipelines, I enjoy creating solutions that are not just functional, but also efficient and elegant.
+🔹 Passionate about AI/ML, GenAI, and LLM integrations (LangChain, OpenAI APIs), I love exploring how AI can enhance productivity and solve complex problems at scale.
+
+🚀 Whether it’s crafting full‑stack applications, deploying AI‑powered chatbots, or optimizing a DB2 query, I’m always up for the challenge.
+
+What if I add it manually?Best Places to Visit in California
+
+NORTHERN CALIFORNIA:
+- San Francisco - iconic Golden Gate Bridge, Alcatraz, vibrant neighborhoods like Chinatown and the Mission
+- Napa Valley and Sonoma - world-class wine regions with beautiful vineyards
+- Lake Tahoe - stunning alpine lake perfect for both summer and winter activities
+- Redwood National and State Parks - home to the tallest trees on Earth
+- Monterey and Carmel - scenic coastline, Monterey Bay Aquarium, and charming downtown Carmel
+
+CENTRAL CALIFORNIA:
+- Big Sur - dramatic coastal cliffs and pristine wilderness along Highway 1
+- Yosemite National Park - breathtaking granite cliffs, waterfalls, and giant sequoias
+- San Luis Obispo - charming college town with nearby Hearst Castle
+
+SOUTHERN CALIFORNIA:
+- Los Angeles - Hollywood, beaches, museums, and diverse neighborhoods
+- San Diego - perfect weather, Balboa Park, San Diego Zoo, and beautiful beaches
+- Orange County beaches - Laguna Beach, Newport Beach, Huntington Beach
+- Joshua Tree National Park - unique desert landscape with iconic Joshua trees
+- Palm Springs - desert oasis known for mid-century architecture and spas
+
+EASTERN SIERRA:
+- Mammoth Lakes - outdoor recreation and stunning mountain scenery
+- Death Valley National Park - otherworldly desert landscapes and extreme geography
+Screenshot captured on August 16, 2025 at 10:49 AM
+
+This screenshot shows the Claude interface in Chrome browser with a permission dialog for the screenshot tool. The image captures:
+
+- Claude chat interface with dark theme
+- Conversation about taking a screenshot
+- Permission modal dialog asking to "Allow always", "Allow once", or "Decline" the screenshot tool
+- Chrome browser frame and tabs
+- Windows taskbar at bottom
+- Time stamp: 10:49 AM, 8/16/2025
+
+The screenshot was successfully captured using Claude's screenshot tool and shows the recursive moment of the tool capturing its own permission request dialog.
+
+---
